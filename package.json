@@ -27,7 +27,7 @@
   "dependencies": {
     "@iobroker/adapter-core": "^3.4.3",
     "serialport": "^13.0.0",
-    "wireless-mbus-parser": "^1.5.0"
+    "wireless-mbus-parser": "^1.6.0"
   },
   "files": [
     "build/",
